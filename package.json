@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-zb-module-scaffold",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Registers the zb-module-scaffold skill for generating empty Maven multi-module personalized projects.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skill/SKILL.md",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

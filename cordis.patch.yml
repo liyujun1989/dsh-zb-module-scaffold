@@ -1,0 +1,4 @@
+- insert:
+    - id: zb-module-scaffold
+      name: '@local/dsh-zb-module-scaffold'
+      config: {}
